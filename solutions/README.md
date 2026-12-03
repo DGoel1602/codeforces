@@ -20,11 +20,11 @@
 | 2500 | 3 |
 | 2600 | 1 |
 | 2700 | 1 |
-| unrated | 295 |
+| unrated | 296 |
 ## Topic Counts
 | Topic | Problems |
 | --- | ---: |
-| greedy | 272 |
+| greedy | 273 |
 | untagged | 265 |
 | math | 215 |
 | constructive algorithms | 171 |
@@ -32,13 +32,13 @@
 | dp | 106 |
 | brute force | 104 |
 | binary search | 80 |
-| data structures | 79 |
-| sortings | 75 |
+| data structures | 80 |
+| sortings | 76 |
 | number theory | 63 |
 | bitmasks | 57 |
 | dfs and similar | 53 |
 | graphs | 49 |
-| two pointers | 44 |
+| two pointers | 45 |
 | trees | 42 |
 | strings | 32 |
 | combinatorics | 29 |
@@ -588,6 +588,7 @@
 | 2274 | B. Prefix |  | greedy |
 | 2274 | C. Lavencia Oranges |  | binary search, constructive algorithms |
 | 2274 | D. Robot Championship |  | math, number theory |
+| 2289 | D. Problem from Yuzhnouralsk |  | data structures, greedy, sortings, two pointers |
 | 100283 | A. Rasheda And The Zeriba |  |  |
 | 100819 | L. Millionaire |  |  |
 | 100819 | M. Magic Trick |  |  |
