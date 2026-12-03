@@ -20,12 +20,12 @@
 | 2500 | 3 |
 | 2600 | 1 |
 | 2700 | 1 |
-| unrated | 298 |
+| unrated | 299 |
 ## Topic Counts
 | Topic | Problems |
 | --- | ---: |
 | greedy | 273 |
-| untagged | 267 |
+| untagged | 268 |
 | math | 215 |
 | constructive algorithms | 171 |
 | implementation | 132 |
@@ -815,6 +815,7 @@
 | 106513 | E. Largest Sorted Partitions |  |  |
 | 106603 | B. Cocktail Sort |  |  |
 | 106603 | F. Knapsack One Million |  |  |
+| 106603 | G. Puzzle Boy |  |  |
 | 106603 | I. Stepping Stones |  |  |
 | 106603 | K. Urban Horizons |  |  |
 | 106666 | H. RSC-IV (Redstone Computer 4) |  |  |
