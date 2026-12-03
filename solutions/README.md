@@ -20,12 +20,12 @@
 | 2500 | 3 |
 | 2600 | 1 |
 | 2700 | 1 |
-| unrated | 297 |
+| unrated | 298 |
 ## Topic Counts
 | Topic | Problems |
 | --- | ---: |
 | greedy | 273 |
-| untagged | 266 |
+| untagged | 267 |
 | math | 215 |
 | constructive algorithms | 171 |
 | implementation | 132 |
@@ -602,6 +602,7 @@
 | 100819 | U. Blur |  |  |
 | 100819 | V. Gears |  |  |
 | 101174 | A. Within Arm's Reach |  |  |
+| 101174 | G. Cairo Corridor |  |  |
 | 101175 | K. Trash Removal |  |  |
 | 101239 | M. Window Manager |  |  |
 | 101606 | A. Alien Sunset |  |  |
