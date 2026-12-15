@@ -20,38 +20,38 @@
 | 2500 | 3 |
 | 2600 | 1 |
 | 2700 | 1 |
-| unrated | 299 |
+| unrated | 339 |
 ## Topic Counts
 | Topic | Problems |
 | --- | ---: |
-| greedy | 273 |
-| untagged | 268 |
-| math | 215 |
-| constructive algorithms | 171 |
-| implementation | 132 |
-| dp | 106 |
-| brute force | 104 |
+| untagged | 298 |
+| greedy | 274 |
+| math | 221 |
+| constructive algorithms | 173 |
+| implementation | 134 |
+| dp | 107 |
+| brute force | 106 |
+| data structures | 82 |
 | binary search | 80 |
-| data structures | 80 |
 | sortings | 76 |
 | number theory | 63 |
-| bitmasks | 57 |
-| dfs and similar | 53 |
+| bitmasks | 61 |
+| dfs and similar | 54 |
 | graphs | 49 |
-| two pointers | 45 |
-| trees | 42 |
-| strings | 32 |
-| combinatorics | 29 |
+| two pointers | 46 |
+| trees | 43 |
+| strings | 33 |
+| combinatorics | 30 |
 | interactive | 27 |
 | games | 22 |
 | dsu | 19 |
 | geometry | 12 |
 | probabilities | 9 |
-| divide and conquer | 6 |
+| divide and conquer | 7 |
 | flows | 6 |
 | 2-sat | 5 |
+| hashing | 5 |
 | shortest paths | 5 |
-| hashing | 4 |
 | graph matchings | 3 |
 | ternary search | 3 |
 | matrices | 2 |
@@ -59,6 +59,7 @@
 | string suffix structures | 2 |
 | communication | 1 |
 | fft | 1 |
+| meet-in-the-middle | 1 |
 ## Problems
 | Contest | Problem | Rating | Topics |
 | --- | --- | --- | --- |
@@ -589,6 +590,19 @@
 | 2274 | C. Lavencia Oranges |  | binary search, constructive algorithms |
 | 2274 | D. Robot Championship |  | math, number theory |
 | 2289 | D. Problem from Yuzhnouralsk |  | data structures, greedy, sortings, two pointers |
+| 2293 | A. Sticky Key |  | implementation, strings |
+| 2293 | B. Divisibility and XOR |  | bitmasks, constructive algorithms, math |
+| 2293 | C. Suitable Pairs |  | data structures, implementation, math, two pointers |
+| 2293 | D. Weight of All Permutations |  | combinatorics, math |
+| 2293 | E. Subsegment Inversion |  | bitmasks, divide and conquer, hashing, meet-in-the-middle, trees |
+| 2294 | A. Domino String |  | greedy |
+| 2294 | B. Koshary II |  | constructive algorithms, math |
+| 2294 | C. Double Split Experiment |  | brute force, data structures, math |
+| 2294 | D. Drama |  | bitmasks, brute force, dfs and similar, dp |
+| 2297 | A. Insert a Number |  |  |
+| 2297 | B. Cut by GCD |  |  |
+| 2297 | C. MEX and XOR |  | bitmasks, math |
+| 2297 | D1. Add and Protect (easy version) |  |  |
 | 100283 | A. Rasheda And The Zeriba |  |  |
 | 100819 | L. Millionaire |  |  |
 | 100819 | M. Magic Trick |  |  |
@@ -808,6 +822,15 @@
 | 106452 | J. Guess the Number! |  |  |
 | 106452 | K. Guessing Game |  |  |
 | 106452 | L. MST |  |  |
+| 106457 | B. Bespin |  |  |
+| 106457 | C. Fontaineblue |  |  |
+| 106457 | E. Gliese-581g |  |  |
+| 106457 | F. Cuqii Scigmah |  |  |
+| 106457 | G. Eridanus Prime |  |  |
+| 106457 | I. Yacworld |  |  |
+| 106457 | J. Island |  |  |
+| 106457 | K. Larila |  |  |
+| 106457 | M. Aerth |  |  |
 | 106513 | A. Big Back |  |  |
 | 106513 | B. Support Beam |  |  |
 | 106513 | C. Sprinkler Piping |  |  |
@@ -851,7 +874,25 @@
 | 106803 | C. Trail Running |  |  |
 | 106803 | D. Maximum Value Plot II: Plot Harder |  |  |
 | 106803 | E. UTPC Code |  |  |
+| 106875 | A. Set Puzzle |  |  |
+| 106875 | B. Chordal Adjustment |  |  |
+| 106875 | C. Orthogonal Hamiltonian |  |  |
+| 106875 | D. Road Signs |  |  |
+| 106875 | E. Zeroing In |  |  |
+| 106875 | G. Checker Fight |  |  |
+| 106875 | H. Post Search |  |  |
+| 106875 | J. Cellular Balance |  |  |
+| 106891 | A. Road Trip |  |  |
+| 106891 | B. River Measurements |  |  |
+| 106891 | C. Karp Pass |  |  |
+| 106891 | D. Falling Out |  |  |
+| 106891 | E. Christmas Lights |  |  |
 | 614269 | A. Canonical Palindromes |  |  |
 | 614269 | C. Corrupted Odyssey |  |  |
 | 614269 | H. Shell Shock |  |  |
+| 706773 | B. Beyblade Assembly |  |  |
+| 706773 | C. Coprime RNG |  |  |
+| 706773 | E. End of Puzzle Boy? |  |  |
+| 706773 | H. Harmonic Engineering |  |  |
+| 706773 | J. Just Two Ranges |  |  |
 | 720386 | I. Empty Triangle | 1600 |  |
