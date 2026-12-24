@@ -1,18 +1,18 @@
 ## Rating Counts
 | Rating | Problems |
 | --- | ---: |
-| 800 | 82 |
+| 800 | 83 |
 | 900 | 29 |
 | 1000 | 21 |
-| 1100 | 35 |
+| 1100 | 36 |
 | 1200 | 31 |
-| 1300 | 41 |
+| 1300 | 42 |
 | 1400 | 35 |
 | 1500 | 33 |
 | 1600 | 29 |
 | 1700 | 24 |
-| 1800 | 53 |
-| 1900 | 39 |
+| 1800 | 54 |
+| 1900 | 40 |
 | 2000 | 23 |
 | 2100 | 3 |
 | 2200 | 6 |
@@ -20,37 +20,37 @@
 | 2500 | 3 |
 | 2600 | 1 |
 | 2700 | 1 |
-| unrated | 339 |
+| unrated | 371 |
 ## Topic Counts
 | Topic | Problems |
 | --- | ---: |
-| untagged | 298 |
-| greedy | 274 |
-| math | 221 |
-| constructive algorithms | 173 |
-| implementation | 134 |
-| dp | 107 |
-| brute force | 106 |
-| data structures | 82 |
-| binary search | 80 |
+| untagged | 322 |
+| greedy | 282 |
+| math | 226 |
+| constructive algorithms | 177 |
+| implementation | 136 |
+| dp | 112 |
+| brute force | 107 |
+| data structures | 83 |
+| binary search | 81 |
 | sortings | 76 |
 | number theory | 63 |
-| bitmasks | 61 |
-| dfs and similar | 54 |
-| graphs | 49 |
-| two pointers | 46 |
-| trees | 43 |
-| strings | 33 |
-| combinatorics | 30 |
+| bitmasks | 62 |
+| dfs and similar | 56 |
+| graphs | 51 |
+| two pointers | 48 |
+| trees | 45 |
+| strings | 35 |
+| combinatorics | 31 |
 | interactive | 27 |
 | games | 22 |
-| dsu | 19 |
+| dsu | 21 |
 | geometry | 12 |
 | probabilities | 9 |
 | divide and conquer | 7 |
-| flows | 6 |
+| flows | 7 |
+| hashing | 6 |
 | 2-sat | 5 |
-| hashing | 5 |
 | shortest paths | 5 |
 | graph matchings | 3 |
 | ternary search | 3 |
@@ -438,6 +438,11 @@
 | 2210 | B. Simply Sitting on Chairs | 900 | data structures, greedy |
 | 2210 | C1. A Simple GCD Problem (Easy Version) | 1200 | greedy, number theory |
 | 2210 | C2. A Simple GCD Problem (Hard Version) | 2100 | dp, greedy, number theory |
+| 2211 | A. Antimedian Deletion | 800 | implementation, math |
+| 2211 | B. Mickey Mouse Constructive | 1100 | constructive algorithms, dp, greedy, math |
+| 2211 | C1. Equal Multisets (Easy Version) | 1300 | binary search, brute force, greedy, two pointers |
+| 2211 | C2. Equal Multisets (Hard Version) | 1800 | constructive algorithms, dsu, greedy |
+| 2211 | D. AND-array | 1900 | bitmasks, combinatorics, math |
 | 2220 | A. Blocked | 800 | greedy, sortings |
 | 2220 | B. OIE Excursion | 1200 | greedy |
 | 2220 | C. Grid L | 1400 | brute force, math |
@@ -603,6 +608,14 @@
 | 2297 | B. Cut by GCD |  |  |
 | 2297 | C. MEX and XOR |  | bitmasks, math |
 | 2297 | D1. Add and Protect (easy version) |  |  |
+| 2297 | E. Array Generator |  | dfs and similar, dsu, graphs, hashing, implementation, trees |
+| 2303 | A. The Last Piece |  | greedy, math, strings |
+| 2303 | B. Ooowl |  | dp, greedy, strings, two pointers |
+| 2303 | C. One-Step Shuffle |  | dp |
+| 2303 | D1. Monkey on Trees (Easy Version) |  | data structures, dp, greedy |
+| 2303 | D2. Monkey on Trees (Hard Version) |  | dp, flows, graphs, greedy |
+| 2303 | E. Respected Bosses |  | constructive algorithms, dfs and similar, greedy, trees |
+| 2303 | F1. Second Derivative (Permutation) |  | constructive algorithms, math |
 | 100283 | A. Rasheda And The Zeriba |  |  |
 | 100819 | L. Millionaire |  |  |
 | 100819 | M. Magic Trick |  |  |
@@ -715,6 +728,18 @@
 | 104783 | R. Cyanide Rivers |  |  |
 | 104783 | S. Screamers in the Storm |  |  |
 | 104783 | W. Win Diesel |  |  |
+| 105109 | A. Skipping Songs |  |  |
+| 105109 | B. 6th heaven |  |  |
+| 105109 | C. A Noteworthy Debut |  |  |
+| 105109 | D. Counting Records |  |  |
+| 105109 | E. Is It Vinyl? |  |  |
+| 105109 | F. Lost in the Album Store |  |  |
+| 105109 | G. Making Records |  |  |
+| 105109 | H. Prefix Tower |  |  |
+| 105109 | I. Record Compression |  |  |
+| 105109 | J. Record The Record Record |  |  |
+| 105109 | K. Sample Heat |  |  |
+| 105109 | L. Two Pizzas |  |  |
 | 105231 | A. Maliang Learning Painting |  |  |
 | 105231 | B. Magic Leeks |  |  |
 | 105231 | C. Liar |  |  |
@@ -896,3 +921,15 @@
 | 706773 | H. Harmonic Engineering |  |  |
 | 706773 | J. Just Two Ranges |  |  |
 | 720386 | I. Empty Triangle | 1600 |  |
+| 741171 | A. Apollo's Launch Code |  |  |
+| 741171 | D. Cookie Calculus |  |  |
+| 741171 | E. Don't use rand() |  |  |
+| 741171 | F. Dungeon Crawl |  |  |
+| 741171 | J. Prime Grid |  |  |
+| 741171 | K. Puzzle Boy's Just Desserts |  |  |
+| 741171 | M. Yet Another Xor Problem 2 |  |  |
+| 741712 | A. Two Pies |  |  |
+| 741712 | B. Campfire Game |  |  |
+| 741712 | C. Jellyfish Jubilee |  |  |
+| 741712 | D2. Into the Core (Hard Version) |  |  |
+| 741712 | E. Golden Ridge |  |  |
