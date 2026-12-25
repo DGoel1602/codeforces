@@ -14,7 +14,7 @@
 | 1800 | 54 |
 | 1900 | 40 |
 | 2000 | 23 |
-| 2100 | 3 |
+| 2100 | 4 |
 | 2200 | 6 |
 | 2300 | 5 |
 | 2500 | 3 |
@@ -25,14 +25,14 @@
 | Topic | Problems |
 | --- | ---: |
 | untagged | 322 |
-| greedy | 284 |
+| greedy | 285 |
 | math | 228 |
 | constructive algorithms | 179 |
 | implementation | 137 |
 | dp | 112 |
 | brute force | 108 |
-| data structures | 83 |
-| binary search | 82 |
+| data structures | 84 |
+| binary search | 83 |
 | sortings | 76 |
 | bitmasks | 63 |
 | number theory | 63 |
@@ -589,6 +589,7 @@
 | 2271 | B. MEX Game | 1000 | games |
 | 2271 | C. XOR Problem | 1400 | bitmasks, constructive algorithms, graphs, greedy, math |
 | 2271 | D. Target Infection | 1700 | binary search, brute force, greedy, implementation, two pointers |
+| 2271 | E. Array Emptying | 2100 | binary search, data structures, greedy |
 | 2272 | A. Maximize One MEX |  |  |
 | 2272 | B. Frogs Jump |  |  |
 | 2272 | C. Yet Another Black Cell Problem |  | binary search |
