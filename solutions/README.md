@@ -4,7 +4,7 @@
 | 800 | 86 |
 | 900 | 29 |
 | 1000 | 22 |
-| 1100 | 36 |
+| 1100 | 37 |
 | 1200 | 31 |
 | 1300 | 42 |
 | 1400 | 36 |
@@ -25,15 +25,15 @@
 | Topic | Problems |
 | --- | ---: |
 | untagged | 322 |
-| greedy | 288 |
+| greedy | 289 |
 | math | 230 |
-| constructive algorithms | 180 |
+| constructive algorithms | 181 |
 | implementation | 138 |
 | dp | 113 |
 | brute force | 108 |
 | data structures | 85 |
 | binary search | 83 |
-| sortings | 76 |
+| sortings | 77 |
 | number theory | 65 |
 | bitmasks | 63 |
 | dfs and similar | 56 |
@@ -602,6 +602,7 @@
 | 2274 | D. Robot Championship |  | math, number theory |
 | 2284 | A1. 15K4JR3B (Easy Version) | 800 | greedy, math, number theory |
 | 2284 | A2. 15K4JR3B (Hard Version) | 800 | greedy, math, number theory |
+| 2284 | B. Introduction to the Niche Internet | 1100 | constructive algorithms, greedy, sortings |
 | 2289 | D. Problem from Yuzhnouralsk |  | data structures, greedy, sortings, two pointers |
 | 2293 | A. Sticky Key |  | implementation, strings |
 | 2293 | B. Divisibility and XOR |  | bitmasks, constructive algorithms, math |
