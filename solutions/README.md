@@ -13,7 +13,7 @@
 | 1700 | 26 |
 | 1800 | 54 |
 | 1900 | 40 |
-| 2000 | 23 |
+| 2000 | 24 |
 | 2100 | 4 |
 | 2200 | 6 |
 | 2300 | 6 |
@@ -26,8 +26,8 @@
 | --- | ---: |
 | untagged | 322 |
 | greedy | 291 |
-| math | 232 |
-| constructive algorithms | 182 |
+| math | 233 |
+| constructive algorithms | 183 |
 | implementation | 138 |
 | dp | 115 |
 | brute force | 109 |
@@ -36,13 +36,13 @@
 | sortings | 77 |
 | number theory | 67 |
 | bitmasks | 63 |
-| dfs and similar | 56 |
-| graphs | 54 |
+| dfs and similar | 57 |
+| graphs | 55 |
 | two pointers | 49 |
-| trees | 45 |
+| trees | 46 |
 | strings | 35 |
 | combinatorics | 31 |
-| interactive | 27 |
+| interactive | 28 |
 | games | 23 |
 | dsu | 21 |
 | geometry | 12 |
@@ -54,10 +54,10 @@
 | shortest paths | 5 |
 | graph matchings | 3 |
 | ternary search | 3 |
+| communication | 2 |
 | matrices | 2 |
 | schedules | 2 |
 | string suffix structures | 2 |
-| communication | 1 |
 | fft | 1 |
 | meet-in-the-middle | 1 |
 ## Problems
@@ -605,6 +605,7 @@
 | 2284 | B. Introduction to the Niche Internet | 1100 | constructive algorithms, greedy, sortings |
 | 2284 | C1. Disgusting + GCD (Constructive Version) | 1300 | constructive algorithms, dp, graphs, greedy, math, number theory |
 | 2284 | C2. Disgusting + GCD (Checker Version) | 1700 | brute force, dp, graphs, greedy, math, number theory |
+| 2284 | D. The Theorem of Two Cans | 2000 | communication, constructive algorithms, dfs and similar, graphs, interactive, math, trees |
 | 2289 | D. Problem from Yuzhnouralsk |  | data structures, greedy, sortings, two pointers |
 | 2293 | A. Sticky Key |  | implementation, strings |
 | 2293 | B. Divisibility and XOR |  | bitmasks, constructive algorithms, math |
