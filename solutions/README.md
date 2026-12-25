@@ -7,7 +7,7 @@
 | 1100 | 36 |
 | 1200 | 31 |
 | 1300 | 42 |
-| 1400 | 35 |
+| 1400 | 36 |
 | 1500 | 33 |
 | 1600 | 29 |
 | 1700 | 24 |
@@ -25,19 +25,19 @@
 | Topic | Problems |
 | --- | ---: |
 | untagged | 322 |
-| greedy | 282 |
-| math | 227 |
-| constructive algorithms | 178 |
+| greedy | 283 |
+| math | 228 |
+| constructive algorithms | 179 |
 | implementation | 136 |
 | dp | 112 |
 | brute force | 107 |
 | data structures | 83 |
 | binary search | 81 |
 | sortings | 76 |
+| bitmasks | 63 |
 | number theory | 63 |
-| bitmasks | 62 |
 | dfs and similar | 56 |
-| graphs | 51 |
+| graphs | 52 |
 | two pointers | 48 |
 | trees | 45 |
 | strings | 35 |
@@ -587,6 +587,7 @@
 | 2267 | F1. XOR Transformations (Easy Version) |  | bitmasks, brute force, implementation, sortings |
 | 2271 | A. Robot Odd Moves | 800 | constructive algorithms, math |
 | 2271 | B. MEX Game | 1000 | games |
+| 2271 | C. XOR Problem | 1400 | bitmasks, constructive algorithms, graphs, greedy, math |
 | 2272 | A. Maximize One MEX |  |  |
 | 2272 | B. Frogs Jump |  |  |
 | 2272 | C. Yet Another Black Cell Problem |  | binary search |
