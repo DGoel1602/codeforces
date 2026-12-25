@@ -1,7 +1,7 @@
 ## Rating Counts
 | Rating | Problems |
 | --- | ---: |
-| 800 | 85 |
+| 800 | 86 |
 | 900 | 29 |
 | 1000 | 22 |
 | 1100 | 36 |
@@ -25,8 +25,8 @@
 | Topic | Problems |
 | --- | ---: |
 | untagged | 322 |
-| greedy | 287 |
-| math | 229 |
+| greedy | 288 |
+| math | 230 |
 | constructive algorithms | 180 |
 | implementation | 138 |
 | dp | 113 |
@@ -34,7 +34,7 @@
 | data structures | 85 |
 | binary search | 83 |
 | sortings | 76 |
-| number theory | 64 |
+| number theory | 65 |
 | bitmasks | 63 |
 | dfs and similar | 56 |
 | graphs | 52 |
@@ -601,6 +601,7 @@
 | 2274 | C. Lavencia Oranges |  | binary search, constructive algorithms |
 | 2274 | D. Robot Championship |  | math, number theory |
 | 2284 | A1. 15K4JR3B (Easy Version) | 800 | greedy, math, number theory |
+| 2284 | A2. 15K4JR3B (Hard Version) | 800 | greedy, math, number theory |
 | 2289 | D. Problem from Yuzhnouralsk |  | data structures, greedy, sortings, two pointers |
 | 2293 | A. Sticky Key |  | implementation, strings |
 | 2293 | B. Divisibility and XOR |  | bitmasks, constructive algorithms, math |
