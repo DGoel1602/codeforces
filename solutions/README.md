@@ -1,7 +1,7 @@
 ## Rating Counts
 | Rating | Problems |
 | --- | ---: |
-| 800 | 83 |
+| 800 | 84 |
 | 900 | 29 |
 | 1000 | 21 |
 | 1100 | 36 |
@@ -26,8 +26,8 @@
 | --- | ---: |
 | untagged | 322 |
 | greedy | 282 |
-| math | 226 |
-| constructive algorithms | 177 |
+| math | 227 |
+| constructive algorithms | 178 |
 | implementation | 136 |
 | dp | 112 |
 | brute force | 107 |
@@ -585,6 +585,7 @@
 | 2264 | C. Madamant's Skating Dynasty |  | combinatorics, math, sortings |
 | 2264 | D. Dr. Agos's Dark Mode |  | brute force, constructive algorithms, math, strings |
 | 2267 | F1. XOR Transformations (Easy Version) |  | bitmasks, brute force, implementation, sortings |
+| 2271 | A. Robot Odd Moves | 800 | constructive algorithms, math |
 | 2272 | A. Maximize One MEX |  |  |
 | 2272 | B. Frogs Jump |  |  |
 | 2272 | C. Yet Another Black Cell Problem |  | binary search |
