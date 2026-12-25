@@ -3,7 +3,7 @@
 | --- | ---: |
 | 800 | 84 |
 | 900 | 29 |
-| 1000 | 21 |
+| 1000 | 22 |
 | 1100 | 36 |
 | 1200 | 31 |
 | 1300 | 42 |
@@ -43,7 +43,7 @@
 | strings | 35 |
 | combinatorics | 31 |
 | interactive | 27 |
-| games | 22 |
+| games | 23 |
 | dsu | 21 |
 | geometry | 12 |
 | probabilities | 9 |
@@ -586,6 +586,7 @@
 | 2264 | D. Dr. Agos's Dark Mode |  | brute force, constructive algorithms, math, strings |
 | 2267 | F1. XOR Transformations (Easy Version) |  | bitmasks, brute force, implementation, sortings |
 | 2271 | A. Robot Odd Moves | 800 | constructive algorithms, math |
+| 2271 | B. MEX Game | 1000 | games |
 | 2272 | A. Maximize One MEX |  |  |
 | 2272 | B. Frogs Jump |  |  |
 | 2272 | C. Yet Another Black Cell Problem |  | binary search |
