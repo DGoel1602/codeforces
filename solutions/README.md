@@ -10,7 +10,7 @@
 | 1400 | 36 |
 | 1500 | 33 |
 | 1600 | 29 |
-| 1700 | 25 |
+| 1700 | 26 |
 | 1800 | 54 |
 | 1900 | 40 |
 | 2000 | 23 |
@@ -25,19 +25,19 @@
 | Topic | Problems |
 | --- | ---: |
 | untagged | 322 |
-| greedy | 290 |
-| math | 231 |
+| greedy | 291 |
+| math | 232 |
 | constructive algorithms | 182 |
 | implementation | 138 |
-| dp | 114 |
-| brute force | 108 |
+| dp | 115 |
+| brute force | 109 |
 | data structures | 85 |
 | binary search | 83 |
 | sortings | 77 |
-| number theory | 66 |
+| number theory | 67 |
 | bitmasks | 63 |
 | dfs and similar | 56 |
-| graphs | 53 |
+| graphs | 54 |
 | two pointers | 49 |
 | trees | 45 |
 | strings | 35 |
@@ -604,6 +604,7 @@
 | 2284 | A2. 15K4JR3B (Hard Version) | 800 | greedy, math, number theory |
 | 2284 | B. Introduction to the Niche Internet | 1100 | constructive algorithms, greedy, sortings |
 | 2284 | C1. Disgusting + GCD (Constructive Version) | 1300 | constructive algorithms, dp, graphs, greedy, math, number theory |
+| 2284 | C2. Disgusting + GCD (Checker Version) | 1700 | brute force, dp, graphs, greedy, math, number theory |
 | 2289 | D. Problem from Yuzhnouralsk |  | data structures, greedy, sortings, two pointers |
 | 2293 | A. Sticky Key |  | implementation, strings |
 | 2293 | B. Divisibility and XOR |  | bitmasks, constructive algorithms, math |
