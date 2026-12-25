@@ -16,7 +16,7 @@
 | 2000 | 23 |
 | 2100 | 4 |
 | 2200 | 6 |
-| 2300 | 5 |
+| 2300 | 6 |
 | 2500 | 3 |
 | 2600 | 1 |
 | 2700 | 1 |
@@ -25,13 +25,13 @@
 | Topic | Problems |
 | --- | ---: |
 | untagged | 322 |
-| greedy | 285 |
+| greedy | 286 |
 | math | 228 |
-| constructive algorithms | 179 |
-| implementation | 137 |
-| dp | 112 |
+| constructive algorithms | 180 |
+| implementation | 138 |
+| dp | 113 |
 | brute force | 108 |
-| data structures | 84 |
+| data structures | 85 |
 | binary search | 83 |
 | sortings | 76 |
 | bitmasks | 63 |
@@ -590,6 +590,7 @@
 | 2271 | C. XOR Problem | 1400 | bitmasks, constructive algorithms, graphs, greedy, math |
 | 2271 | D. Target Infection | 1700 | binary search, brute force, greedy, implementation, two pointers |
 | 2271 | E. Array Emptying | 2100 | binary search, data structures, greedy |
+| 2271 | F. Beautiful Pillers | 2300 | constructive algorithms, data structures, dp, greedy, implementation |
 | 2272 | A. Maximize One MEX |  |  |
 | 2272 | B. Frogs Jump |  |  |
 | 2272 | C. Yet Another Black Cell Problem |  | binary search |
